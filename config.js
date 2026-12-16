@@ -7,7 +7,7 @@ window.CONFIG = {
 
   // Link do checkout do VIP na Hub.la (o padrão, sem order bump). O teste "orderbump-v1" abaixo troca o link por versão.
   // Vazio = botão mostra um aviso.
-  LINK_CHECKOUT: "https://pay.hub.la/o3IjM8S2Shbp3YJI3Owv",
+  LINK_CHECKOUT: "https://pay.hubla.com.br/o3IjM8S2Shbp3YJI3Owv",
   CUPOM: "BLACK",
   // Link padrão: o checkout sem cupom (de R$ 3.058 por R$ 397). O teste "cupom-v1" troca pelo link com o cupom BLACK.
   CUPOM_APLICADO: true,
@@ -68,8 +68,8 @@ window.CONFIG = {
       nome: "cupom-v1",
       pesos: { A: 50, B: 50 },
       variantes: {
-        A: { linkCheckout: "https://pay.hub.la/o3IjM8S2Shbp3YJI3Owv" },
-        B: { linkCheckout: "https://pay.hub.la/WKYYwK2YG3UFQOIYs8OY?coupon=BLACK", cupomAplicado: "sim" },
+        A: { linkCheckout: "https://pay.hubla.com.br/o3IjM8S2Shbp3YJI3Owv" },
+        B: { linkCheckout: "https://pay.hubla.com.br/WKYYwK2YG3UFQOIYs8OY?coupon=BLACK", cupomAplicado: "sim" },
       },
     },
   ],
